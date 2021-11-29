@@ -1,1 +1,1 @@
-Made with ❤️ by Teasel
+<p align="center"> Made with ❤️ by Teasel </p>
