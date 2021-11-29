@@ -1,4 +1,5 @@
-The supported languages are
+## List of all the supported languages
+
 ```
 {
  'af': 'afrikaans',
